@@ -19,9 +19,6 @@
 // plot them afterwards: the raw laser beams, the laser points converted into
 // room coordinates (which draws the map), the robot's trajectory, and its
 // speed over time.
-//
-// The package.xml and CMakeLists.txt at the top of the repo build this node
-// with colcon. See the README for the steps.
 
 #include <chrono>
 #include <cmath>
