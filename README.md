@@ -119,7 +119,7 @@ The simulations below use a 2D simulator with a laser model, not Gazebo. The ROS
 
 All four with captions:
 
-https://github.com/user-attachments/assets/dd883456-4455-4b79-8d9c-7a8ea2422d77
+https://github.com/user-attachments/assets/bc240001-260a-4899-b2df-5bcb4c615565
 
 The same video is in the repo as [ros2-mobile-robotics-demo.mp4](media/demo/ros2-mobile-robotics-demo.mp4) (92 s).
 
