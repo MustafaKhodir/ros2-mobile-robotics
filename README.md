@@ -42,7 +42,7 @@ Both robots start at (30, 30) cm facing 45 degrees with a 30 cm wheelbase, and a
 
 ### Environment map (environment_map.cpp, private)
 
-The map is just a text file of x y points. Each pillar and the charger is a circle of 18 points, the walls are a point every centimetre, and the robot is a 25 cm square in the corner at (0.3, 0.3). Plotting the two columns as a scatter chart gives the room layout, which is what the charger node is driving through.
+The map is just a text file of x y points. Each pillar and the charger is a circle of 18 points, the walls are a point every centimetre, and the robot is a 25 cm square in the corner at (0.3, 0.3). Plotting the two columns as a scatter chart gives the room layout, which is what the charger node is driving through. The two large rings in the screenshot come from other data in the same spreadsheet and are not part of the map.
 
 ![The environment map plotted as a scatter chart](media/figures/environment-map-plot.png)
 
