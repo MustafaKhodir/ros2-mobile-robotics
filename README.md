@@ -28,7 +28,7 @@ Every tick the x, y and heading are appended to myodom.txt. I logged two runs on
 
 ### Laser navigation (outline/python/laser_navigation.py)
 
-The node works out each beam's angle from the scan's own angle_min and angle_increment, so it does not depend on the scanner giving exactly one reading per degree. It takes the nearest usable reading in the 30 degrees either side of straight ahead. A beam with nothing inside the scanner's maximum range counts as clear, so open space never stops the robot. Readings that are NaN or below the minimum range are skipped, which also covers the zero the real sensor reports for a beam that gets no return. If either side is under 0.5 m the robot stops moving forward and turns on the spot at 0.5 rad/s away from the nearer obstacle, right if it is on the left and left if it is on the right, then carries on at 0.2 m/s once the cone is clear. If there is no usable reading anywhere in the cone, the robot stops rather than drive blind, and if no new scan has arrived for one second it publishes zero velocity until scans come back. The laser topic has to be subscribed with best effort reliability or nothing arrives.
+The node works out each beam's angle from the scan's own angle_min and angle_increment, so it does not depend on the scanner giving exactly one reading per degree. It takes the nearest usable reading in the 30 degrees either side of straight ahead. A beam with nothing inside the scanner's maximum range counts as clear, so open space never stops the robot. Readings that are NaN or below the minimum range are skipped, which also covers the zero the real sensor reports for a beam that gets no return. If either side is under 0.5 m the robot stops moving forward and turns on the spot at 0.5 rad/s away from the nearer obstacle, right if it is on the left and left if it is on the right, then carries on at 0.2 m/s once the cone is clear. If there is no usable reading anywhere in the cone, the robot stops rather than driving blind, and if no new scan has arrived for one second it publishes zero velocity until scans come back. The laser topic has to be subscribed with best effort reliability or nothing arrives.
 
 I used this with Cartographer and RViz to build SLAM maps of the arena. Driving the robot by hand with the keyboard took about 5 minutes in simulation and over 8 minutes on the real robot, because the real arena is much bigger. Letting the node drive took about 3 minutes in simulation and 6 minutes for real, with no collisions in either. The things I would add next are a particle filter for the pose estimate and a random walk so the robot stops repeating the same loop when there are no obstacles.
 
@@ -87,11 +87,11 @@ The source code is private. Selected parts are available to employers for techni
 
 ## What's in this repo
 
-- `sample/` a complete, tested piece of the square path node's maths.
-- `outline/` outline files for the main programs: function names, structure and comments only. The working logic is in the private repository.
-- `media/photos/` the TurtleBot in the arena.
-- `media/figures/` the plots and screenshots of the runs.
-- `media/demo/` the demo recordings, GIFs to watch here and one MP4 with captions.
+- `sample/`: a complete, tested piece of the square path node's maths.
+- `outline/`: outline files for the main programs: function names, structure and comments only. The working logic is in the private repository.
+- `media/photos/`: the TurtleBot in the arena.
+- `media/figures/`: the plots and screenshots of the runs.
+- `media/demo/`: the demo recordings, GIFs to watch here and one MP4 with captions.
 
 ## Demo
 
@@ -99,7 +99,7 @@ The source code is private. Selected parts are available to employers for techni
 
 ![The real TurtleBot driving between cardboard pillars in the arena](media/demo/real-turtlebot-arena.gif)
 
-The simulations below use a 2D simulator with a laser model, not Gazebo. The ROS2 nodes run unchanged on a stand in for rclpy.
+The simulations below use a 2D simulator with a laser model, not Gazebo. The ROS2 nodes run unchanged on a stand-in for rclpy.
 
 **Square path (simulation).** trajectory_tracking.py driving the 1 m square on wheel odometry alone.
 
